@@ -1,0 +1,43 @@
+<!DOCTYPE html><html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,maximum-scale=1">
+<meta name="theme-color" content="#000000"><link rel="manifest" href="manifest.json">
+<link rel="apple-touch-icon" href="icons/icon-192.png"><title>FitJourney</title>
+<style>
+:root{--bg:#0d0d0b;--card:#191a14;--card2:#22251a;--line:#3b4226;--olive:#5e6b34;--olive2:#7d8c47;--w:#f6f1ea;--mute:#b9b5a6;--r:#c4705c;--r2:#e3998a}
+*{box-sizing:border-box}html{background:var(--bg)}
+body{margin:0;font-family:'Playfair Display',Georgia,'Times New Roman',serif;background:radial-gradient(circle at top,#1b1d13 0,#0d0d0b 60%);color:var(--w);padding-bottom:96px;min-height:100vh}
+header{background:#000;padding:20px 18px 16px;border-bottom:3px solid var(--r);text-align:center;box-shadow:0 3px 14px #000}
+header h1{margin:0;font-size:28px;letter-spacing:4px;font-weight:normal;text-transform:uppercase;color:var(--w)}
+header h1 span{color:var(--r)}header small{color:var(--olive2);font-style:italic;font-size:14px;letter-spacing:1px}
+main{padding:14px;max-width:680px;margin:auto}
+.card{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:18px;margin-bottom:14px;box-shadow:0 4px 16px #000a}
+h2{font-size:20px;color:var(--w);margin:0 0 12px;padding-bottom:8px;border-bottom:1px solid var(--olive);letter-spacing:.5px;font-weight:normal}
+nav{position:fixed;bottom:0;left:0;right:0;display:flex;background:#000;border-top:2px solid var(--olive)}
+nav button{flex:1;border:0;background:none;padding:10px 0 12px;font-family:inherit;font-size:13px;color:var(--mute);letter-spacing:.5px}
+nav button b{display:block;font-size:32px;line-height:40px;margin-bottom:2px}
+nav button.on{color:#fff;background:var(--olive);border-top:3px solid var(--r);margin-top:-2px}
+.btn{background:var(--r);color:#fff;border:1px solid var(--r2);border-radius:10px;padding:13px 18px;font-family:inherit;font-size:16px;letter-spacing:.5px}
+.btn:active{background:var(--r2)}.btn.g{background:var(--olive);border-color:var(--olive2)}
+.btn.s{padding:8px 14px;font-size:15px}
+input,select{width:100%;padding:13px;border:1px solid var(--line);border-radius:10px;font-family:inherit;font-size:16px;margin:6px 0 12px;background:#0d0d0b;color:#fff}
+input::placeholder{color:#8a877a}small{color:var(--mute)}
+.row{display:flex;gap:10px;align-items:center}.row>*{flex:1}
+.item{display:flex;justify-content:space-between;align-items:center;padding:12px 0;border-bottom:1px solid var(--line);font-size:16px}
+.item div small{color:var(--mute);font-size:13px}.kc{color:var(--r2);font-weight:bold;white-space:nowrap}
+.chips{display:flex;gap:8px;overflow-x:auto;margin-bottom:10px;padding-bottom:4px}
+.chip{border:1px solid var(--olive);background:transparent;color:#fff;border-radius:20px;padding:9px 16px;font-family:inherit;font-size:15px;white-space:nowrap}
+.chip.on{background:var(--r);border-color:var(--r2)}
+.quote{font-style:italic;text-align:center;font-size:18px;color:#fff;background:linear-gradient(135deg,var(--olive),#3b4226);border:1px solid var(--olive2);border-left:5px solid var(--r);line-height:1.5}
+.ring{display:flex;align-items:center;gap:14px;flex-wrap:wrap}.stat{text-align:center;flex:1}.stat b{display:block;font-size:24px;color:var(--r2)}
+.bar{height:14px;background:#0d0d0b;border-radius:7px;overflow:hidden;border:1px solid var(--line)}.bar i{display:block;height:100%;background:linear-gradient(90deg,var(--olive2),var(--r))}
+.ex{display:flex;gap:14px;align-items:center}.ex svg{width:150px;height:112px;background:#0d0d0b;border-radius:12px;border:1px solid var(--line);flex:none}
+.big svg{width:100%;height:auto;background:#0d0d0b;border-radius:12px}
+.timer{font-size:64px;text-align:center;color:var(--r2);margin:10px 0;letter-spacing:2px}
+.c{text-align:center}
+</style></head><body>
+<header><h1>Fit Journey</h1><small>Grace · Strength · Discipline</small></header>
+<main id="app"></main>
+<nav><button data-t="home" class="on"><b>⌂</b>Today</button><button data-t="food"><b>🍛</b>Food</button><button data-t="work"><b>🧘</b>Workout</button><button data-t="prog"><b>📈</b>Progress</button><button data-t="me"><b>⚙</b>Profile</button></nav>
+<script src="data.js"></script><script src="app.js"></script>
+<script>if('serviceWorker' in navigator)navigator.serviceWorker.register('./sw.js',{scope:'./'});</script>
+</body></html>
